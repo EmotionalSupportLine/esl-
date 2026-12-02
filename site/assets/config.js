@@ -35,7 +35,7 @@ window.ESL = {
   neutrino: { script: "https://neutrinoplatform.com/js/widget-v2/loader.js", key: "b5545dd0e19bcd4f2f9f1d959456e778038a98bc", transitKey: "5a9615047c3d45d235176ff704d765965ff62b14" },
   // Founding coaching spots left at the current price (the Stripe link closes itself after 4)
   coachingSpots: 4,
-  foundingOpen: true,
+  foundingOpen: false,
   email: "careteam@theemotionalsupportline.com",
   callHours: "Mondays and Tuesdays, noon to 7 pm Mountain",
 };

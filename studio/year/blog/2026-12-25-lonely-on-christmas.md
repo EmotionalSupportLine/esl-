@@ -71,7 +71,7 @@ And if tonight feels darker than lonely: this isn't a crisis line. If you're in 
 
 ## What about after the holidays?
 
-Christmas is one day. Loneliness, for many of us, is a longer season. If that's true for you, the Nest is our membership for exactly that. You get a live group call the first Sunday of every month, guided meditations, daily tools for getting outside and into the light, and $50 support calls whenever you need them. It's $19 a month. You can [see what's inside the Nest](/#nest).
+Christmas is one day. Loneliness, for many of us, is a longer season. If that's true for you, the Nest is our membership for exactly that. You get a live group call the first Sunday of every month, guided meditations, daily tools for getting outside and into the light, and $50 support calls on Mondays and Tuesdays. It's $19 a month. You can [see what's inside the Nest](/#nest).
 
 ## One last thing
 

@@ -871,7 +871,8 @@
   "date": "2026-12-28",
   "time": "08:00",
   "type": "relatable",
-  "status": "approved",
+  "status": "hold",
+  "hold_reason": "Editor 2026-12-24: the graphic says 'Book a call' but no caption carries the 988 line. Tracee to add it in Buffer (all 5 channels).",
   "images": [
    "https://theemotionalsupportline.com/social/12-28-relatable.jpg"
   ],

@@ -6,8 +6,8 @@ description: Curious about vagus nerve exercises? Here are five gentle, low-stak
 keyword: vagus nerve exercises
 cta: reset
 pose: sound-meditation
-banner: time-joygasm-garden
-banner_alt: EmoOwl's two owls resting in a painted watercolor garden
+banner: in-the-moment-circle
+banner_alt: "In The Moment Emotional Support: women on the phone with labels for nervous system regulation, real people in real time (never AI) and evidence-based methods"
 status: approved
 ---
 "Vagus nerve exercises." You've probably seen them all over your feed: humming, cold water, gargling, eye movements, someone very calm in a very clean kitchen.
